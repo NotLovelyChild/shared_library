@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>动画 on XXBox</title>
+    <link>http://localhost:1313/tags/%E5%8A%A8%E7%94%BB/</link>
+    <description>Recent content in 动画 on XXBox</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <managingEditor>JackMChen@163.com (Jack Chen)</managingEditor>
+    <webMaster>JackMChen@163.com (Jack Chen)</webMaster>
+    <copyright>© 2026 Jack Chen</copyright>
+    <lastBuildDate>Sat, 04 Apr 2026 23:19:49 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/%E5%8A%A8%E7%94%BB/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>超级马力欧银河大电影</title>
+      <link>http://localhost:1313/posts/categories/movies/the_super_mario_galaxy_movie/</link>
+      <pubDate>Sat, 04 Apr 2026 23:19:49 +0800</pubDate>
+      <author>JackMChen@163.com (Jack Chen)</author>
+      <guid>http://localhost:1313/posts/categories/movies/the_super_mario_galaxy_movie/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

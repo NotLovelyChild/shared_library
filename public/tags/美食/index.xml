@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>美食 on XXBox</title>
+    <link>http://localhost:1313/tags/%E7%BE%8E%E9%A3%9F/</link>
+    <description>Recent content in 美食 on XXBox</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <managingEditor>JackMChen@163.com (Jack Chen)</managingEditor>
+    <webMaster>JackMChen@163.com (Jack Chen)</webMaster>
+    <copyright>© 2026 Jack Chen</copyright>
+    <atom:link href="http://localhost:1313/tags/%E7%BE%8E%E9%A3%9F/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>$title$</title>
+      <link>http://localhost:1313/posts/categories/food/zhimajiang3/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>JackMChen@163.com (Jack Chen)</author>
+      <guid>http://localhost:1313/posts/categories/food/zhimajiang3/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on XXBox</title>
+    <link>http://localhost:1313/post/</link>
+    <description>Recent content in Posts on XXBox</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <managingEditor>JackMChen@163.com (Jack Chen)</managingEditor>
+    <webMaster>JackMChen@163.com (Jack Chen)</webMaster>
+    <copyright>© 2026 Jack Chen</copyright>
+    <lastBuildDate>Wed, 18 Mar 2026 10:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>我的第一篇完整资源分享文章</title>
+      <link>http://localhost:1313/post/first-full-article/</link>
+      <pubDate>Wed, 18 Mar 2026 10:00:00 +0800</pubDate>
+      <author>JackMChen@163.com (Jack Chen)</author>
+      <guid>http://localhost:1313/post/first-full-article/</guid>
+      <description>这是一篇包含Blowfish主题所有常用样式的资源分享示例文章，涵盖图片展示、下载按钮、代码块、列表等核心功能，可直接作为模板复用。</description>
+      
+    </item>
+    
+  </channel>
+</rss>

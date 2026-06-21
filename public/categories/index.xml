@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Categories on XXBox</title>
+    <link>http://localhost:1313/categories/</link>
+    <description>Recent content in Categories on XXBox</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <managingEditor>JackMChen@163.com (Jack Chen)</managingEditor>
+    <webMaster>JackMChen@163.com (Jack Chen)</webMaster>
+    <copyright>© 2026 Jack Chen</copyright>
+    <lastBuildDate>Sun, 21 Jun 2026 11:04:05 +0800</lastBuildDate><atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>美食教程</title>
+      <link>http://localhost:1313/categories/%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B/</link>
+      <pubDate>Sun, 21 Jun 2026 11:04:05 +0800</pubDate>
+      <author>JackMChen@163.com (Jack Chen)</author>
+      <guid>http://localhost:1313/categories/%E7%BE%8E%E9%A3%9F%E6%95%99%E7%A8%8B/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>
